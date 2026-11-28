@@ -447,11 +447,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795886301,
-        "narHash": "sha256-cymfBggkAnmR4vsuaN6fLpnvZTx369oIG6Z1kWtS44g=",
+        "lastModified": 1795900252,
+        "narHash": "sha256-BiflU7eMtQfWMoU0+s3el3pO32+QqEiB/CqRrT13WhA=",
         "ref": "main",
-        "rev": "8b20458b9e1cc4a82e4e193f322eeefaf853e48f",
-        "revCount": 70,
+        "rev": "20401f0cb7d1b1135912285bc259eb606e081a94",
+        "revCount": 71,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/relago"
       },
