@@ -40,10 +40,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795655343,
-        "narHash": "sha256-GtEnFlzPM0/WBDF3E/iggCN4cRRfOaJ+kDW71eyy4FI=",
+        "lastModified": 1795906640,
+        "narHash": "sha256-B2K5hSEQpVT+IUsl7mH0alfoa+5J2bV90LO/lV9aDR8=",
         "ref": "master",
-        "rev": "4a974e2f96527fab5dfd08efb7f04167f66057be",
+        "rev": "1c58b5ecf39360364ecd66ae36a867e144e2caf7",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/nix-cachyos-kernel"
