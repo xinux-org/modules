@@ -89,10 +89,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794575595,
-        "narHash": "sha256-iBaFyGv6zOET3p4Qnzchycndtu/ViLsTbWkAoVxoChM=",
+        "lastModified": 1796059792,
+        "narHash": "sha256-+h7mmF4xbJeMqQRgxlZvDtnFmP4paAqgj4lGWJZh7to=",
         "ref": "main",
-        "rev": "bca0f9c59116b5649306334fc72237c5c7b24eab",
+        "rev": "83384bb802fc2712d9c0883f5fbd33ffbc9d440c",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/e-imzo-manager"
