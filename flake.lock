@@ -12,10 +12,10 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796063232,
-        "narHash": "sha256-UGBARfyAqCQvk03iwCI/ggFlwtpkq+4s/eIrNWTGaNQ=",
+        "lastModified": 1796086594,
+        "narHash": "sha256-UVhbnly2rKJ/oe1Gpx6xzNFsQDYszhyQZL7xycThGgY=",
         "ref": "refs/heads/main",
-        "rev": "275cbef41d3967377bb8a7c8074ef0469141f4f4",
+        "rev": "c1c5ddf9bf69b7c8c8ebd5fe05ac18254571a0c2",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/aagl-gtk-on-nix"
@@ -775,10 +775,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796061361,
-        "narHash": "sha256-XmQRYmCd22MpWiwyFtuuDJuar4nennR0AlRgAdznQgQ=",
+        "lastModified": 1796089689,
+        "narHash": "sha256-CjgOAcoQjyoMzN5zrD1r0mNGvRW2gOu3qFLSCQLdmYw=",
         "ref": "refs/heads/main",
-        "rev": "c7698fe8722342121891fa6a6ac1353264304075",
+        "rev": "cbd51410b65db69661211cdd336d7021818b7279",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
