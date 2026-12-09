@@ -371,10 +371,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794394649,
-        "narHash": "sha256-yqQttSgki4BTIHTjepvCsGC5UkCQYYBIExaPcKPoLMg=",
+        "lastModified": 1796798796,
+        "narHash": "sha256-pM7UspO0lFKNXidwylBgGy4NCdGTDB4wHI40zDXvq2Y=",
         "ref": "main",
-        "rev": "261199f050a02a02e952df7aff910bd760365550",
+        "rev": "7687716cee2090380c5d505a50e07730d732491d",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/software-center"
