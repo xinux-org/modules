@@ -159,15 +159,6 @@
       };
     };
 
-    # An Anime Game Launcher
-    aagl = {
-      url = "git+https://git.oss.uzinfocom.uz/mirrors/aagl-gtk-on-nix?shallow=1";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        flake-compat.follows = "xinux-lib/flake-compat";
-      };
-    };
-
     # Bug reporter for Xinux
     relago = {
       url = "git+https://git.oss.uzinfocom.uz/xinux/relago?ref=main";

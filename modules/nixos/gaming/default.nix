@@ -10,15 +10,7 @@ let
   cfg = config.modules.gaming;
 in
 {
-  imports = [
-    inputs.aagl.nixosModules.default
-  ];
-
-  options.modules.gaming = {
-    steam = mkEnableOption "steam gaming platform";
-
-    aagl = mkEnableOption "an anime game launcher";
-  };
+  options.modules.gaming.steam = mkEnableOption "steam gaming platform";
 
   config =
     with types;
@@ -50,10 +42,6 @@ in
               ];
           };
         };
-      })
-
-      (mkIf cfg.aagl {
-        programs.anime-game-launcher.enable = cfg.aagl;
       })
     ];
 }

@@ -26,7 +26,7 @@
   - Hunspell spell checker on system and firefox browser
 - Extension modules
   - Developer tools (Docker, Podman, Bluer templates)
-  - Gaming (Steam, Aagl)
+  - Gaming (Steam)
   - Intel, Amd, Nvidia nix configs
   - Various karnel options (zen, hardened, libre, stable, latest)
   - Shell (zsh, starship, rust core-utils)

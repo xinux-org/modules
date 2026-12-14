@@ -16,8 +16,3 @@ options:
     description: "Setup steam with its environment."
     type: !switch
       default: false
-  - label: "An Anime Game Launcher"
-    id: modules.gaming.aagl
-    description: "Setup anime games launcher for Genshin Impact."
-    type: !switch
-      default: false

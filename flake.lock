@@ -1,31 +1,5 @@
 {
   "nodes": {
-    "aagl": {
-      "inputs": {
-        "flake-compat": [
-          "xinux-lib",
-          "flake-compat"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "rust-overlay": "rust-overlay"
-      },
-      "locked": {
-        "lastModified": 1796565028,
-        "narHash": "sha256-JcQeHIvhEH26yc104/UmbboqOm4TZNsNpwoYXNw+egg=",
-        "ref": "refs/heads/main",
-        "rev": "cafa641552c369d14788cc95f6673cbdd0a3fbe6",
-        "shallow": true,
-        "type": "git",
-        "url": "https://git.oss.uzinfocom.uz/mirrors/aagl-gtk-on-nix"
-      },
-      "original": {
-        "shallow": true,
-        "type": "git",
-        "url": "https://git.oss.uzinfocom.uz/mirrors/aagl-gtk-on-nix"
-      }
-    },
     "cachyos-kernel": {
       "inputs": {
         "flake-compat": [
@@ -40,10 +14,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796709524,
-        "narHash": "sha256-fMlDtn502IUZSeyjFfd4O1k4pmSBRmdGeDK1IGZatAg=",
+        "lastModified": 1796979024,
+        "narHash": "sha256-uZjOoV1bmRkHEYFTOHayPXNuJJrlMzajug23j94lnPc=",
         "ref": "master",
-        "rev": "b99bd631a41cd2a3fed010a305826ade1b664b72",
+        "rev": "3d687517b720f69d39df163722954e86126fb60f",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/nix-cachyos-kernel"
@@ -68,6 +42,31 @@
         "owner": "ipetkov",
         "repo": "crane",
         "type": "github"
+      }
+    },
+    "crash": {
+      "inputs": {
+        "flake-parts": [
+          "relago",
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "relago",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795976285,
+        "narHash": "sha256-mfPWgNBN4zWVDKGN62f9WjHXtSjYjfXjEb0cj72Uz7Q=",
+        "ref": "refs/heads/main",
+        "rev": "620d0e209527cff4981de50b31e24a70fd3c40ba",
+        "revCount": 12,
+        "type": "git",
+        "url": "https://git.oss.uzinfocom.uz/xinux/crash"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.oss.uzinfocom.uz/xinux/crash"
       }
     },
     "e-imzo-manager": {
@@ -239,10 +238,10 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796469794,
-        "narHash": "sha256-LoAUS+cHY3js9oXsEUY6C105Ky+uSOu+XAWAL8lo+Hc=",
+        "lastModified": 1796983410,
+        "narHash": "sha256-CD0mapqB8+KV09PjqG447+4SVVroYr42o04B1sIIm14=",
         "ref": "refs/heads/main",
-        "rev": "77fc1936850b4cf2f10275bbbbe237b445e32d55",
+        "rev": "7f83f596613003e1ab4c2d5e9fda4dbf1de7ed2b",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/helium-browser-nix-flake"
@@ -413,10 +412,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "ref": "nixos-unstable",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/nixpkgs"
@@ -431,6 +430,7 @@
     "relago": {
       "inputs": {
         "crane": "crane",
+        "crash": "crash",
         "flake-parts": [
           "flake-parts"
         ],
@@ -447,11 +447,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795900252,
-        "narHash": "sha256-BiflU7eMtQfWMoU0+s3el3pO32+QqEiB/CqRrT13WhA=",
+        "lastModified": 1796965476,
+        "narHash": "sha256-cdhJ7BDiJEczT1czs18Oq97q4CA1091zcBkVmhGYVyY=",
         "ref": "main",
-        "rev": "20401f0cb7d1b1135912285bc259eb606e081a94",
-        "revCount": 71,
+        "rev": "73ddb92f3bcf7c7ead054adedd267dab914c8d0c",
+        "revCount": 72,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/relago"
       },
@@ -463,7 +463,6 @@
     },
     "root": {
       "inputs": {
-        "aagl": "aagl",
         "cachyos-kernel": "cachyos-kernel",
         "e-imzo-manager": "e-imzo-manager",
         "flake-parts": "flake-parts",
@@ -484,27 +483,6 @@
         "xinux-tour": "xinux-tour",
         "xinux-wallpaper": "xinux-wallpaper",
         "zen-browser": "zen-browser"
-      }
-    },
-    "rust-overlay": {
-      "inputs": {
-        "nixpkgs": [
-          "aagl",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1794216702,
-        "narHash": "sha256-J+4v+Olc/2mN/bSc9CuAQ/PB7c0w1mzDJK8JvS7rKmM=",
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "rev": "b70538330f20adc9665afa2976471eb5b85ebd1f",
-        "type": "github"
-      },
-      "original": {
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "type": "github"
       }
     },
     "systems": {
@@ -775,10 +753,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796780656,
-        "narHash": "sha256-4BFwk7Z7GRmVexZXfxbycwE7QbY7pkIK6osi5SO2SpI=",
+        "lastModified": 1797212259,
+        "narHash": "sha256-owhEoFWrLI15Dt1xsWtZ+iDBd4CzAY5841ZTpQO76M8=",
         "ref": "refs/heads/main",
-        "rev": "47a75f6cf0cb57dc0383bc122fdac174f44eb829",
+        "rev": "ccce4d72ded1ed2fd1d471dc1f80eab6a89ee059",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
