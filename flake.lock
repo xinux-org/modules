@@ -2356,10 +2356,10 @@
         "nixpkgs": "nixpkgs_12"
       },
       "locked": {
-        "lastModified": 1797252028,
-        "narHash": "sha256-/tFphnjHXdKjb6XLd2rfeewMJLj57N2/gJnGTYvIqwc=",
+        "lastModified": 1797297913,
+        "narHash": "sha256-ZGPSamuinjc4Yjn+0Ai1LQ4h8jsZdImJJ9UvVilYiLo=",
         "ref": "refs/heads/main",
-        "rev": "f9329a75d21aa2437f3d5364342e0c6130981aa0",
+        "rev": "e249e8772f90aaa8b0d7ee44e34ac06ff7c16c95",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/zen-browser-flake"
