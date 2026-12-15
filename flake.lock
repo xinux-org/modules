@@ -1275,10 +1275,10 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1797325443,
-        "narHash": "sha256-dAIMrP2EKDB9w44S7/JN7UXnHkbk0TGSd3EsWVDrQDY=",
+        "lastModified": 1797327874,
+        "narHash": "sha256-FMcU0t+m6mLTKExwoIO4N1s/q6hUQWad6uWz5qd1JDU=",
         "ref": "main",
-        "rev": "b900091248b402a0cd57846cf2246bf62225d4d1",
+        "rev": "d82a019369e7733f3c0bb0f5e91239e942745974",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/software-center"
