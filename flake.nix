@@ -9,7 +9,7 @@
     xin.url = "git+https://git.oss.uzinfocom.uz/xinux/xin?ref=main&shallow=1";
 
     # New Xinux Settings app
-    xinux-settings.url = "git+https://git.oss.uzinfocom.uz/xinux/settings?ref=main&shallow=1";
+    xinux-settings.url = "git+https://git.oss.uzinfocom.uz/xinux/settings?rev=baeff70d61d8b8b5414105eb161348f3339c4e85&shallow=1";
 
     # Software Center
     nix-software-center = {
