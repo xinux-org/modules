@@ -2299,7 +2299,7 @@
       "locked": {
         "lastModified": 1795858446,
         "narHash": "sha256-8FUb/M27KuCZxeHtx8dT5HsRbX98iSop1l1zkQNa+sg=",
-        "ref": "HEAD",
+        "ref": "refs/heads/main",
         "rev": "baeff70d61d8b8b5414105eb161348f3339c4e85",
         "shallow": true,
         "type": "git",
