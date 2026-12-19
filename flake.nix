@@ -13,7 +13,7 @@
 
     # Software Center
     nix-software-center = {
-      url = "git+https://git.oss.uzinfocom.uz/xinux/software-center?ref=main&shallow=1";
+      url = "git+https://git.oss.uzinfocom.uz/xinux/software-center?ref=refs/tags/0.5.0&shallow=1";
       inputs = {
         nixpkgs.follows = "nixpkgs";
         xinux-lib.follows = "xinux-lib";
