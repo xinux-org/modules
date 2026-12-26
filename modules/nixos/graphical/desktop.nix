@@ -162,7 +162,7 @@ in
         hack-font
         hermit
         inter
-        iosevka
+        # iosevka
         lato        
         mononoki
         montserrat
