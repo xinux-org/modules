@@ -179,7 +179,8 @@ in
     {
       # Default sudo-rs for better security
       security = {
-        sudo-rs.enable = lib.mkDefault true;
+        sudo.enable = false;
+        sudo-rs.enable = true;
       };
 
       # Pre-installed packages
