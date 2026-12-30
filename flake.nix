@@ -41,7 +41,7 @@
       url = "git+https://git.oss.uzinfocom.uz/xinux/software-center?ref=main&shallow=1";
       inputs = {
         nixpkgs.follows = "nixpkgs";
-        xinux-lib.follows = "xinux-lib";
+        flake-parts.follows = "flake-parts";
         git-hooks.follows = "xinux-lib/git-hooks";
         treefmt-nix.follows = "xinux-lib/treefmt-nix";
         nixos-appstream-data.inputs.flake-utils.follows = "flake-utils";
@@ -155,7 +155,7 @@
       url = "git+https://git.oss.uzinfocom.uz/mirrors/helium-browser-nix-flake?shallow=1";
       inputs = {
         nixpkgs.follows = "nixpkgs";
-        utils.inputs.systems.follows = "systems";
+        utils.follows = "flake-utils";
       };
     };
 
@@ -165,7 +165,6 @@
       inputs = {
         nixpkgs.follows = "nixpkgs";
         flake-parts.follows = "flake-parts";
-        flake-utils.follows = "flake-utils";
         git-hooks-nix.follows = "xinux-lib/git-hooks";
         treefmt-nix.follows = "xinux-lib/treefmt-nix";
       };
